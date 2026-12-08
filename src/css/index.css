@@ -1,0 +1,73 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+}  
+
+html,
+body {
+    background-color: white;
+    font-family:'Montserrat', Arial, sans-serif;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    right: 0;
+    width: auto;
+}
+
+a {
+	outline: none;
+	cursor: pointer;
+}
+  
+img {
+  object-fit: cover;
+	user-select: none;
+	-khtml-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+}
+
+/* flexbox styling */
+.flex-column {
+	align-content: center;
+	align-items: stretch;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+}
+
+.flex-row {
+	align-items: center;
+	align-content: stretch;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+	margin: 0 auto 20px;
+}
+
+.top-row {
+	padding-top: 10px;
+}
+
+.flex-item {
+	margin: 10px 0;
+}
+/* flexbox styling end */
+
+.main-content {
+	line-height: 2;
+	padding: 25px;
+}
+
+.profile-image {
+	border-radius: 50%;
+	max-height: 250px;
+	min-width: 250px;
+	vertical-align: top;
+}
