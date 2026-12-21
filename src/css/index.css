@@ -1,12 +1,17 @@
 @font-face {
     font-family: 'Montserrat';
     src: url('../fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
-}  
+}
+
+html {
+	font-size: 100%;
+}
 
 html,
 body {
     background-color: white;
     font-family:'Montserrat', Arial, sans-serif;
+	font-size: 1rem;
     left: 0;
     margin: 0;
     padding: 0;
@@ -21,13 +26,34 @@ a {
 }
   
 img {
-  object-fit: cover;
+	object-fit: cover;
 	user-select: none;
 	-khtml-user-select: none;
 	-moz-user-select: none;
 	-ms-user-select: none;
 	-webkit-touch-callout: none;
 	-webkit-user-select: none;
+}
+
+h1, h2 {
+	text-align: center;
+	overflow-wrap: break-word;
+	text-wrap: balance;
+}
+
+h1 {
+	font-size: clamp(1.75rem, 6vw + 0.5rem, 3rem);
+	line-height: 1.05;
+	letter-spacing: -0.02em;
+	margin: 0.5em 0;
+}
+
+h2 {
+	font-size: clamp(1.375rem, 3.5vw + 0.6rem, 2.5rem);
+	line-height: 1.2;
+	letter-spacing: -0.01em;
+	margin: 0.75em 0 0.35em;
+	flex: 0 0 100%;
 }
 
 /* flexbox styling */
@@ -52,14 +78,33 @@ img {
 	margin: 0 auto 20px;
 }
 
-.top-row {
-	padding-top: 10px;
-}
-
 .flex-item {
 	margin: 10px 0;
 }
+
+.flex-item--full {
+	margin: 0;
+	flex: 0 0 auto;
+	width: 100%;
+	min-width: 0;
+}
+
+.flex-item--full img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
 /* flexbox styling end */
+
+.hearts {
+	font-size: 2em;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.links {
+	align-content: flex-start;
+}
 
 .main-content {
 	line-height: 2;
@@ -72,14 +117,14 @@ img {
 
 .profile-image {
 	border-radius: 50%;
+	margin-left: auto;
+    margin-right: auto;
 	max-height: 250px;
 	min-width: 250px;
 	padding-bottom: 25px;
 	vertical-align: top;
 }
 
-.hearts {
-	font-size: 2em;
-    margin-left: auto;
-    margin-right: auto;
+.top-row {
+	padding-top: 10px;
 }
